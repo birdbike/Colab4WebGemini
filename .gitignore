@@ -1,0 +1,27 @@
+# Local secrets, runtime state, and machine-specific config
+config.json
+.env
+.env.*
+
+# Virtual environments & downloaded binaries
+.venv/
+venv/
+bin/
+logs/
+workspace/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+{
+  "host": "127.0.0.1",
+  "port": 8765,
+  "gflow_port": 8766,
+  "enable_gflow": false,
+  "secret_path": "",
+  "colab_exe": "",
+  "gflow_exe": "",
+  "default_colab_profile": "",
+  "workspace_dir": "./workspace",
+  "max_output_chars": 24000,
+  "auto_approve_hints": true,
+  "tunnel_provider": "auto",
+  "cf_tunnel_token": "",
+  "cf_public_url": ""
+}
